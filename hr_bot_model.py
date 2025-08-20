@@ -56,7 +56,7 @@ credential = ClientSecretCredential(TENANT,CLIENT_ID,CLIENT_SECRET)
 VAULT_URL= os.getenv('VAULT_URL')
 client = SecretClient(vault_url=VAULT_URL, credential=credential)
 # openai_key = client.get_secret("DExGenAIGPTKey")
-openai_key = "d68d399cc97f4c6a9c06484e4173f629"
+openai_key = "key"
  
 os.environ["OPENAI_API_TYPE"] = "azure"
 # os.environ["OPENAI_API_KEY"] = openai_key.value
